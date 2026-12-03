@@ -1,0 +1,6 @@
+1. Place inf_snowballs in your resources folder.
+2. Ensure ox_inventory is started before ensure inf_snowballs in server.cfg.
+3. Confirm WEAPON_SNOWBALL exists in ox_inventory/data/weapons.lua.
+4. Enable snowy weather (XMAS recommended), then press E outdoors on foot.
+5. Adjust config.lua as needed. If your weather resource exposes a server GlobalState weather string, set ServerWeatherStateKey to its key for server-side weather enforcement.
+Without that integration, weather is checked client-side only. E may overlap with other interactions; players can rebind it in FiveM key bindings. Weather checks do not verify actual ground material.

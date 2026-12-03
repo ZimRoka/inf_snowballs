@@ -1,0 +1,8 @@
+fx_version 'cerulean'
+game 'gta5'
+author 'ZimRoka'
+description 'INF Snowballs'
+shared_script 'config.lua'
+client_script 'client.lua'
+server_script 'server.lua'
+dependency 'ox_inventory'
